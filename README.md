@@ -13,7 +13,7 @@ In a [previous project](https://github.com/bh247484/wwise-quake3-integration/pul
 
 ## Where can I see MittelVec in action?
 
-[link to snes hack project]...
+Check out this experimental project that hacks custom sound effects and music into the emulated hardware audio lifecycle of a Super Nintendo to see an example MittelVec integration: https://github.com/bh247484/ares/pull/1
 
 ## How can I use MittelVec in my own projects?
 
